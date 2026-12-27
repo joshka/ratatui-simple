@@ -1,5 +1,7 @@
 # Ratatui Simple App
 
+> This repository is archived and no longer maintained.
+
 This is a WIP simple template app for [Ratatui]
 
 ## Todo
